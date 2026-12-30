@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local runtime state
+data/agent_memory.db
+data/agent_memory.db-journal
+data/agent_memory.db-wal
+data/agent_memory.db-shm
+.env
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

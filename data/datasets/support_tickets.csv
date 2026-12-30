@@ -1,0 +1,51 @@
+ticket_id,category,priority,status,response_mins,resolution_hrs,customer_tier
+SUP-1001,Performance,High,In Progress,19,2.5,Standard
+SUP-1002,API_Error,Low,Resolved,26,3.8,Enterprise
+SUP-1003,Feature_Request,Medium,Escalated,33,5.1,Standard
+SUP-1004,Authentication,High,Open,40,6.4,Enterprise
+SUP-1005,Billing,Low,In Progress,12,7.7,Standard
+SUP-1006,Performance,Medium,Resolved,19,9.0,Enterprise
+SUP-1007,API_Error,High,Escalated,26,2.3,Standard
+SUP-1008,Feature_Request,Low,Open,33,3.6,Enterprise
+SUP-1009,Authentication,Medium,In Progress,40,4.9,Standard
+SUP-1010,Billing,High,Resolved,12,6.2,Enterprise
+SUP-1011,Performance,Low,Escalated,19,7.5,Standard
+SUP-1012,API_Error,Critical,Escalated,54,8.5,Enterprise
+SUP-1013,Feature_Request,High,In Progress,33,2.1,Standard
+SUP-1014,Authentication,Low,Resolved,40,3.4,Enterprise
+SUP-1015,Billing,Medium,Escalated,12,4.7,Standard
+SUP-1016,Performance,High,Open,19,6.0,Enterprise
+SUP-1017,API_Error,Low,In Progress,26,7.3,Standard
+SUP-1018,Feature_Request,Medium,Resolved,33,8.6,Enterprise
+SUP-1019,Authentication,High,Escalated,40,1.9,Standard
+SUP-1020,Billing,Low,Open,12,3.2,Enterprise
+SUP-1021,Performance,Medium,In Progress,19,4.5,Standard
+SUP-1022,API_Error,High,Resolved,26,5.8,Enterprise
+SUP-1023,Feature_Request,Low,Escalated,33,7.1,Standard
+SUP-1024,Authentication,Medium,Open,40,8.4,Enterprise
+SUP-1025,Billing,High,In Progress,12,1.7,Standard
+SUP-1026,Performance,Low,Resolved,19,3.0,Enterprise
+SUP-1027,API_Error,Medium,Escalated,26,4.3,Standard
+SUP-1028,Feature_Request,High,Open,33,5.6,Enterprise
+SUP-1029,Authentication,Low,In Progress,40,6.9,Standard
+SUP-1030,Billing,Medium,Resolved,12,8.2,Enterprise
+SUP-1031,Performance,High,Escalated,19,1.5,Standard
+SUP-1032,API_Error,Critical,Escalated,49,8.5,Enterprise
+SUP-1033,Feature_Request,Medium,In Progress,33,4.1,Standard
+SUP-1034,Authentication,High,Resolved,40,5.4,Enterprise
+SUP-1035,Billing,Low,Escalated,12,6.7,Standard
+SUP-1036,Performance,Medium,Open,19,8.0,Enterprise
+SUP-1037,API_Error,High,In Progress,26,1.3,Standard
+SUP-1038,Feature_Request,Low,Resolved,33,2.6,Enterprise
+SUP-1039,Authentication,Medium,Escalated,40,3.9,Standard
+SUP-1040,Billing,High,Open,12,5.2,Enterprise
+SUP-1041,Performance,Low,In Progress,19,6.5,Standard
+SUP-1042,API_Error,Medium,Resolved,26,7.8,Enterprise
+SUP-1043,Feature_Request,High,Escalated,33,9.1,Standard
+SUP-1044,Authentication,Low,Open,40,2.4,Enterprise
+SUP-1045,Billing,Medium,In Progress,12,3.7,Standard
+SUP-1046,Performance,High,Resolved,19,5.0,Enterprise
+SUP-1047,API_Error,Low,Escalated,26,6.3,Standard
+SUP-1048,Feature_Request,Medium,Open,33,7.6,Enterprise
+SUP-1049,Authentication,High,In Progress,40,8.9,Standard
+SUP-1050,Billing,Low,Resolved,12,2.2,Enterprise
